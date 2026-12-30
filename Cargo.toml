@@ -1,0 +1,9 @@
+[package]
+name = "mod-autowalk"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Client mod: a rebindable key toggles walking forward."
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
